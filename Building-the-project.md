@@ -1,0 +1,28 @@
+The basic requirement for building the project is to have Android SDK installed and configured. Detailed instructions are accessible within [SDK documentation](https://developer.android.com/sdk/installing/index.html).
+
+##### Getting the sources
+Always updated sources are available as at [our GitHub](https://github.com/robin92/tw4a) and can be downloaded on your machine using [git](https://git-scm.com/) version control system
+```
+$ git clone https://github.com/robin92/tw4a
+```
+The always stable implementation is available on the `master` branch. Although stable it has not been released yet. Those are tagged using semantic versioning pattern. Displaying them is performed with
+```
+$ git tag -l
+```
+
+##### Building
+This project uses Gradle build system to conform with the Android development standards. Additionally the projects ships with a `gradle-wrapper` so there is no need for you to install anything on your system. On -nix system issue
+```
+./gradlew build
+```
+command and watch the all process of downloading dependencies and building being performed.
+
+When you connect your Android device and activate ADB mode you can check if the tests are passing with
+```
+./gradlew connectedCheck
+```
+
+Gradle comes with many other targets which can be listed with
+```
+./gradlew tasks
+```
