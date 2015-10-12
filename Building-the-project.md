@@ -11,12 +11,18 @@ $ git tag -l
 ```
 
 ##### Building
-This project uses Gradle build system to conform with the Android development standards. Additionally the projects ships with a `gradle-wrapper` so there is no need for you to install anything on your system. On -nix system issue
+This project uses Gradle build system to conform with the Android development standards. Additionally the projects ships with a `gradle-wrapper` so there is no need for you to install anything on your system. Just create a file with location of your Android SDK
+```
+echo "sdk.dir=/path/to/android/sdk" > local.properties
+```
+and issue
 ```
 ./gradlew build
 ```
-command and watch the all process of downloading dependencies and building being performed.
-
+command. All dependencies will be downloaded and the build performed. You can run tests that don't require Android device with
+```
+./gradlew test
+```
 When you connect your Android device and activate ADB mode you can check if the tests are passing with
 ```
 ./gradlew connectedCheck
