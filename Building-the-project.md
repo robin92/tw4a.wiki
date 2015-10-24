@@ -21,11 +21,15 @@ and issue
 ```
 command. All dependencies will be downloaded and the build performed. You can run tests that don't require Android device with
 ```
-./gradlew test
+./gradlew check
 ```
 When you connect your Android device and activate ADB mode you can check if the tests are passing with
 ```
 ./gradlew connectedCheck
+```
+Usually both testing targets are invoked
+```
+./gradlew check connectedCheck
 ```
 
 Gradle comes with many other targets which can be listed with
