@@ -13,7 +13,7 @@ $ git tag -l
 ##### Building
 This project uses Gradle build system to conform with the Android development standards. Additionally the projects ships with a `gradle-wrapper` so there is no need for you to install anything on your system. Just create a file with location of your Android SDK
 ```
-echo "sdk.dir=/path/to/android/sdk" > local.properties
+echo "sdk.dir=/path/to/android/sdk" >> local.properties
 ```
 and issue
 ```
